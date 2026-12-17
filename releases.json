@@ -284,7 +284,7 @@
         "state": "uploaded",
         "size": 296719575,
         "digest": "sha256:9c95d2d2ce0c2d448dd199e061c5f17601a7325d9746e60cfcdc581057dbd1ef",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-12-16T17:52:33Z",
         "updated_at": "2026-12-16T17:52:54Z",
         "browser_download_url": "https://github.com/Rodert/wechat-android-versions/releases/download/v8.0.81_20261216/weixin8081android3240_0x28005131_arm64_1.apk"
@@ -320,7 +320,7 @@
         "state": "uploaded",
         "size": 111,
         "digest": "sha256:7130757ee06d3293e5e8c4649ee50084f8de280d444ebe582bef13b35475d050",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-12-16T17:52:33Z",
         "updated_at": "2026-12-16T17:52:34Z",
         "browser_download_url": "https://github.com/Rodert/wechat-android-versions/releases/download/v8.0.81_20261216/weixin8081android3240_0x28005131_arm64_1.apk.sha256"
@@ -2601,7 +2601,7 @@
         "state": "uploaded",
         "size": 280302239,
         "digest": "sha256:ff507d8ca93d735342a5e29d374beadce166e1c3cba8302f655f0c194331fb3b",
-        "download_count": 75,
+        "download_count": 79,
         "created_at": "2026-09-10T12:10:34Z",
         "updated_at": "2026-09-10T12:10:47Z",
         "browser_download_url": "https://github.com/Rodert/wechat-android-versions/releases/download/v8.0.78/weixin8078android3180_0x28004e30_arm64.apk"
@@ -3263,7 +3263,7 @@
         "state": "uploaded",
         "size": 278625648,
         "digest": "sha256:25a749fb18175a3b2a735621665d9a24fa527f08955b3e1c6fe05b67620b67ea",
-        "download_count": 49,
+        "download_count": 50,
         "created_at": "2026-08-22T07:37:41Z",
         "updated_at": "2026-08-22T07:38:00Z",
         "browser_download_url": "https://github.com/Rodert/wechat-android-versions/releases/download/v8.0.77/weixin8077android3160_0x28004d30_arm64.apk"
