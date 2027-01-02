@@ -3263,7 +3263,7 @@
         "state": "uploaded",
         "size": 278625648,
         "digest": "sha256:25a749fb18175a3b2a735621665d9a24fa527f08955b3e1c6fe05b67620b67ea",
-        "download_count": 67,
+        "download_count": 68,
         "created_at": "2026-08-22T07:37:41Z",
         "updated_at": "2026-08-22T07:38:00Z",
         "browser_download_url": "https://github.com/Rodert/wechat-android-versions/releases/download/v8.0.77/weixin8077android3160_0x28004d30_arm64.apk"
